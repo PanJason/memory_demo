@@ -1,0 +1,52 @@
+# Compiled object files
+*.o
+*.obj
+*.lo
+*.la
+*.pch
+*.gch
+*.d
+
+# Static / shared libraries
+*.a
+*.lib
+*.dll
+*.so
+*.dylib
+
+# Executables and binaries
+*.exe
+*.out
+*.app
+*.elf
+
+# Debugging and profiling
+*.dSYM/
+*.su
+*.prof
+*.gcda
+*.gcno
+
+# Build system artifacts
+build/
+build-*/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+*.cmake
+Makefile*
+!Makefile
+.deps/
+.libs/
+
+# IDE / tooling metadata
+.vscode/
+.idea/
+*.code-workspace
+compile_commands.json
+compile_flags.txt
+
+# Misc
+*.log
+*.swp
+*.swo
