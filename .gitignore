@@ -50,3 +50,8 @@ compile_flags.txt
 *.log
 *.swp
 *.swo
+
+# Binary files
+allocator
+allocation_anon
+allocation_mixed
